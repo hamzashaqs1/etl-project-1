@@ -2,7 +2,7 @@ import pandas as pd
 from sqlalchemy import create_engine
 
 USER = 'root'
-PASSWORD = 'Myempire!407'
+password = "DB_PASSWORD"
 HOST = 'localhost'
 PORT = '3306'
 DATABASE = 'etl_project1'
